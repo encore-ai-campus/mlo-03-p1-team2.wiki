@@ -1,5 +1,3 @@
-# Project Structure
-
 ```text
 mlo-03-p1-team2/
 ├── backend/                  # FastAPI 백엔드
